@@ -1,11 +1,9 @@
 package br.com.fabiomagoo.calculatronic.domain.model;
 
-import module java.base;
-import br.com.fabiomagoo.calculatronic.domain.operations.Division;
-import br.com.fabiomagoo.calculatronic.domain.operations.Operation;
-import br.com.fabiomagoo.calculatronic.domain.operations.Subtraction;
-import br.com.fabiomagoo.calculatronic.domain.operations.Addiction;
+import br.com.fabiomagoo.calculatronic.domain.operations.*;
 import br.com.fabiomagoo.calculatronic.structure.logger.CalculatronicLogger;
+
+import java.util.Objects;
 
 /**
  * <p><b>Core Domain Entity & State Engine</b></p>
@@ -68,7 +66,7 @@ public class Calculatronic {
 
         //Pattern Matching + Switch Expression with exaustivity control
         this.memory = switch (operation){
-            case Addiction s -> this.memory + s.valor();
+            case Addition s -> this.memory + s.valor();
             case Subtraction s -> this.memory - s.valor();
             case Division d -> {
                 if(d.valor() == 0){

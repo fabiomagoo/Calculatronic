@@ -16,7 +16,7 @@ package br.com.fabiomagoo.calculatronic.domain.operations;
  * </ul>
  * </p>
  */
-public sealed interface Operation permits Division, Subtraction, Addiction {
+public sealed interface Operation permits Division, Subtraction, Addition {
 
 
 

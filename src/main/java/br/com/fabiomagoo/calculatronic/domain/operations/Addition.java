@@ -1,7 +1,7 @@
 package br.com.fabiomagoo.calculatronic.domain.operations;
 
 /**
- * <p><b>Immutable Data Carrier for Addiction Operation</b></p>
+ * <p><b>Immutable Data Carrier for Addition Operation</b></p>
  *
  * <p><b>Architecture Reason</b> It has no internal behavior, being just a DTO that hold the value needed for a addiction</p>
  * <p><b>SOLID & Java Design</b>
@@ -14,4 +14,4 @@ package br.com.fabiomagoo.calculatronic.domain.operations;
  *
  * @param valor the numerical value to be added the calculatronic memory by.
  */
-public record Addiction(double valor) implements Operation{}
+public record Addition(double valor) implements Operation{}

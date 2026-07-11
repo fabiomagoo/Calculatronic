@@ -21,7 +21,7 @@ public class SimpleReport implements CalculatronicReport {
      */
     public void generateReport(Calculatronic calc) {
         System.out.println("\n========================================");
-        System.out.println("        ESTADO FINAL DA MEMÓRIA         ");
+        System.out.println("        ESTADO FINAL DA MEMORIA         ");
         System.out.println("========================================");
         System.out.printf(" Saldo Atual: %.4f%n", calc.getMemory());
         System.out.println("========================================\n");
