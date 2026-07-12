@@ -1,8 +1,4 @@
-# 🧮 Advanced Modular Calculator — Java 25 & SOLID Architecture
-
-[![Java Version](https://shields.io)](https://openjdk.org)
-[![Build Tool](https://shields.io)](https://apache.org)
-[![License](https://shields.io)](LICENSE)
+# Advanced Modular Calculator — Java 25 & SOLID Architecture
 
 A high-performance calculator application built using **Java 25**, architected under **Clean Architecture** guidelines, and strictly adhering to all 5 **SOLID** principles. 
 
@@ -10,7 +6,7 @@ The primary objective of this project is to showcase the synergy between robust 
 
 ---
 
-## 🚀 Java 25 Features Leveraged
+## Java 25 Features Leveraged
 
 This project bypasses legacy Java boilerplate and implements state-of-the-art platform features:
 
@@ -21,7 +17,7 @@ This project bypasses legacy Java boilerplate and implements state-of-the-art pl
 
 ---
 
-## 🏗️ SOLID Implementation Details
+## SOLID Implementation Details
 
 The codebase is fully decoupled to guarantee seamless manutenibilidade and codebase isolation:
 
@@ -33,7 +29,7 @@ The codebase is fully decoupled to guarantee seamless manutenibilidade and codeb
 
 ---
 
-## 💎 Technical Edge: Sealed Interfaces + Records
+## Technical Edge: Sealed Interfaces + Records
 
 Instead of standard object-oriented polymorphism, this system builds on **Immutable Data Carriers and Functional Programming**:
 
@@ -43,7 +39,7 @@ Instead of standard object-oriented polymorphism, this system builds on **Immuta
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 src/
@@ -72,7 +68,7 @@ src/
 
 ---
 
-## 🧪 Testing Strategy
+## Testing Strategy
 
 The test suite is built on **JUnit 5** and **AssertJ**, focusing on performance and encapsulation:
 
@@ -82,7 +78,7 @@ The test suite is built on **JUnit 5** and **AssertJ**, focusing on performance 
 
 ---
 
-## 🛠️ How to Run the Project (IDE and CLI independent)
+## How to Run the Project (IDE and CLI independent)
 
 ### Prerequisites
 *   **Java Development Kit (JDK) 25** or higher installed.
@@ -109,7 +105,7 @@ Since the project relies on **Maven**, you do not need an IDE to compile or run 
 
 ---
 
-## ✉️ Contact
+## Contact
 
 Developed by **Fabio Barreto** — Feel free to reach out, open issues, or submit a pull request!
 
