@@ -6,12 +6,12 @@ import java.time.format.DateTimeFormatter;
 /**
  * <p><b>Concrete Low-Level Console Printer</b></p>
  *
- * <p><b>Architecture Rationale:</b> Fulfills logging by attaching metadata tags and timestamps, dumping
+ * <p><b>Architecture Reason:</b> Fulfills logging by attaching metadata tags and timestamps, dumping
  * packets straight onto the standard terminal stream.</p>
  *
  * <p><b>SOLID Design:</b>
  * <ul>
- *   <li><b>Single Responsibility Principle (SRP):</b> Cares exclusively about time-formatting conversions
+ *   <li><b>S</b>olid: Cares exclusively about time-formatting conversions
  *   and handling terminal out stream formatting layout rules.</li>
  * </ul>
  * </p>

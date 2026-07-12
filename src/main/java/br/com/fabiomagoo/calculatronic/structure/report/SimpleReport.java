@@ -5,11 +5,12 @@ import br.com.fabiomagoo.calculatronic.domain.model.Calculatronic;
 /**
  * <p><b>Concrete Simple ASCII Terminal Presenter</b></p>
  *
- * <p><b>Architecture Rationale:</b> Handles end-user aesthetic framing formatting, generating clean boundary lines for readability.</p>
+ * <p><b>Architecture Reason:</b> Handles end-user aesthetic framing formatting,
+ * generating clean boundary lines for readability.</p>
  *
  * <p><b>SOLID Design:</b>
  * <ul>
- *   <li><b>Single Responsibility Principle (SRP):</b> Has exactly one reason to mutate: structural adjustments to the output layout design.</li>
+ *   <li><b>S</b>olid: Has exactly one reason to mutate: structural adjustments to the output layout design.</li>
  * </ul>
  * </p>
  */
