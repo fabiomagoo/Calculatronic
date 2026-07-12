@@ -64,6 +64,33 @@ class CalculatronicTest {
         }
     }
 
+    @Nested
+    @DisplayName("Fluent Architectural Invariant Tests")
+    class ArchitecturalInvariants {
+
+        @Test
+        @DisplayName("LSP Guard: Division by zero must fail fast and keep memory intact")
+        void shouldThrowExceptionOnDivisionByZero() {
+            // No AssertJ, capturar e validar exceções é uma experiência fluida e elegante
+            assertThatThrownBy(() -> calculatronic.execute(new Division(0)))
+                    .isInstanceOf(ArithmeticException.class)
+                    .hasMessageContaining("Critical Error: impossible division by zero");
+
+            // Garantindo o Liskov Substitution Principle (LSP)
+            assertThat(calculatronic.getMemory())
+                    .as("Memory must remain untouched after a failed structural operation")
+                    .isEqualTo(BASELINE_MEMORY);
+        }
+
+        @Test
+        @DisplayName("DIP Guard: Constructor must deny null injections immediately")
+        void shouldFailFastWhenInstantiatedWithNullLogger() {
+            assertThatThrownBy(() -> new Calculatronic(10.0, null))
+                    .isInstanceOf(NullPointerException.class)
+                    .hasMessage("Logger cannot be null");
+        }
+    }
+
     /**
      * Made internal class to make use of Test Stubbing tecnich
      * It has only the purpose to collect test metrics
